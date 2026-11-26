@@ -14,7 +14,7 @@ workflows:
       xcode: latest
       vars:
         BUNDLE_ID: com.nordicaffairsmedia.tickets
-        APP_STORE_APPLE_ID: "REPLACE_WITH_APPLE_ID_NUMBER_OF_THE_APP"   # App Store Connect -> the app -> App Information -> Apple ID (digits only)
+        APP_STORE_APPLE_ID: "6839540689"   # App Store Connect -> the app -> App Information -> Apple ID (digits only)
         VITE_CMS_URL: https://nordicaffairsmedia.com
         VITE_API_URL: https://nordic-affairs-media-backend.onrender.com
         VITE_SITE_URL: https://nordicaffairsmedia.com
