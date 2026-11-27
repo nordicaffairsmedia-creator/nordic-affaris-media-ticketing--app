@@ -62,12 +62,12 @@ export default function EventDetails() {
     if (first) setTierId(first.tierId)
   }, [event, avail, tierId])
 
-  if (loading && !event) return (<><DetailHeader title="Event" /><main className={`${COLUMN} pt-16`}><Loading /></main></>)
+  if (loading && !event) return (<><DetailHeader title="Event" /><main className={`${COLUMN} pt-header`}><Loading /></main></>)
   if (!event)
     return (
       <>
         <DetailHeader title="Event" />
-        <main className={`${COLUMN} pt-16`}>
+        <main className={`${COLUMN} pt-header`}>
           <Notice icon="event_busy" title="Event not found" action={<Link to="/" className="mt-2 rounded-lg bg-primary px-4 py-2 font-label-md text-on-primary">Back to events</Link>}>
             It may have ended or been removed.
           </Notice>
@@ -116,7 +116,7 @@ export default function EventDetails() {
           </>
         }
       />
-      <main className={`${COLUMN} pb-40 pt-16`}>
+      <main className={`${COLUMN} pb-40 pt-header`}>
         <section className="px-gutter pt-space-sm">
           <div className="overflow-hidden rounded-xl bg-surface-container-low shadow-xl">
             <Poster src={event.poster} title={event.title} className="aspect-video w-full" />

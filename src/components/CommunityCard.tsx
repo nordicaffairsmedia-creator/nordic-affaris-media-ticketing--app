@@ -11,7 +11,7 @@ export function CommunityCard({ c, joined }: { c: Community; joined: boolean }) 
     >
       <div className="min-w-0 flex-1">
         <h3 className="font-headline-sm text-headline-sm text-on-surface">{c.name}</h3>
-        <p className="mt-0.5 line-clamp-2 font-body-sm text-body-sm text-on-surface-variant">{c.kind === 'community' ? '♪ ' : ''}{c.tagline}</p>
+        <p className="mt-0.5 line-clamp-2 font-body-sm text-body-sm text-on-surface-variant">{c.tagline}</p>
       </div>
       <span
         className={`shrink-0 rounded-lg border px-4 py-2 font-label-md text-label-md ${

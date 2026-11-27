@@ -23,6 +23,9 @@
 }
 
 @layer utilities {
+  .pt-header {
+    padding-top: calc(4rem + env(safe-area-inset-top, 0px));
+  }
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }

@@ -6,11 +6,11 @@ import type { Community } from './types'
 
 /** The five communities every install starts with. The admin (Communities) adds songs, links and more to them. */
 const DEFAULTS: Community[] = [
-  { slug: 'malayali', name: 'Malayali', script: 'മല', tagline: 'Malayalam songs · events', accent: 'gold', order: 1 },
-  { slug: 'tamil', name: 'Tamil', script: 'தமி', tagline: 'Tamil songs · events', accent: 'blue', order: 2 },
-  { slug: 'telugu', name: 'Telugu', script: 'తె', tagline: 'Telugu songs · events', accent: 'gold', order: 3 },
-  { slug: 'kannada', name: 'Kannada', script: 'ಕನ್', tagline: 'Kannada songs · events', accent: 'blue', order: 4 },
-  { slug: 'north-indian', name: 'North Indian', script: 'हिं', tagline: 'Hindi & Punjabi songs · events', accent: 'gold', order: 5 },
+  { slug: 'malayali', name: 'Malayali', script: 'മല', tagline: 'Connect', accent: 'gold', order: 1 },
+  { slug: 'tamil', name: 'Tamil', script: 'தமி', tagline: 'Connect', accent: 'blue', order: 2 },
+  { slug: 'telugu', name: 'Telugu', script: 'తె', tagline: 'Connect', accent: 'gold', order: 3 },
+  { slug: 'kannada', name: 'Kannada', script: 'ಕನ್', tagline: 'Connect', accent: 'blue', order: 4 },
+  { slug: 'north-indian', name: 'North Indian', script: 'हिं', tagline: 'Connect', accent: 'gold', order: 5 },
 ].map((d) => ({
   kind: 'community' as const,
   description: '',
@@ -34,7 +34,7 @@ async function load(): Promise<Community[]> {
     if (!r) out.push(d)
     else if (r.active) out.push({ ...d, ...r, tagline: d.tagline, script: r.script || d.script })
   }
-  for (const r of bySlug.values()) if (r.active) out.push({ ...r, tagline: r.tagline || 'Songs · events' })
+  for (const r of bySlug.values()) if (r.active) out.push({ ...r, tagline: r.tagline || 'Connect' })
   return out.sort((a, b) => a.order - b.order)
 }
 

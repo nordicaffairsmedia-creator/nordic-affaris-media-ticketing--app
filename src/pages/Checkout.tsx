@@ -144,12 +144,12 @@ export default function Checkout() {
   const left = expiresAt ? Math.max(0, Math.floor((expiresAt - now) / 1000)) : 0
   const clock = `${String(Math.floor(left / 60)).padStart(2, '0')}:${String(left % 60).padStart(2, '0')}`
 
-  if (loading && !event) return (<><DetailHeader title="Checkout" /><main className={`${COLUMN} pt-16`}><Loading /></main></>)
+  if (loading && !event) return (<><DetailHeader title="Checkout" /><main className={`${COLUMN} pt-header`}><Loading /></main></>)
   if (!event)
     return (
       <>
         <DetailHeader title="Checkout" />
-        <main className={`${COLUMN} pt-16`}>
+        <main className={`${COLUMN} pt-header`}>
           <Notice icon="event_busy" title="Event not found" action={<Link to="/" className="mt-2 rounded-lg bg-primary px-4 py-2 font-label-md text-on-primary">Browse events</Link>}>
             This event is no longer available.
           </Notice>
