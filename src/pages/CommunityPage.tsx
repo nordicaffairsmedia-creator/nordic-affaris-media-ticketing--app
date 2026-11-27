@@ -57,8 +57,13 @@ export default function CommunityPage({ kind = 'community' }: { kind?: 'communit
     <>
       <DetailHeader title={c.name} />
       <main className={`${COLUMN} min-h-screen pb-nav pt-header`}>
-        <section className="relative overflow-hidden bg-gradient-to-br from-[#1f3560] via-surface-container to-surface px-gutter pb-space-lg pt-space-lg">
-          {c.cover ? <img src={c.cover} alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" /> : null}
+        <section className={`relative overflow-hidden bg-gradient-to-br from-[#1f3560] via-surface-container to-surface px-gutter pb-space-lg pt-space-lg ${c.cover ? 'flex min-h-[340px] flex-col justify-end' : ''}`}>
+          {c.cover ? (
+            <>
+              <img src={c.cover} alt="" className="absolute inset-0 h-full w-full object-cover object-top opacity-90" />
+              <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent" aria-hidden />
+            </>
+          ) : null}
           <div className="relative flex flex-col gap-space-sm">
             <span className="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary">{isOrg ? 'Organisation' : 'Community'}</span>
             <h1 className="font-headline-xl-mobile text-headline-xl-mobile leading-tight text-on-surface">
