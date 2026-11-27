@@ -38,7 +38,7 @@ export default function CommunityPage({ kind = 'community' }: { kind?: 'communit
     return (
       <>
         <DetailHeader title={isOrg ? 'Organisation' : 'Community'} />
-        <main className={`${COLUMN} min-h-screen pb-24 pt-header`}>
+        <main className={`${COLUMN} min-h-screen pb-nav pt-header`}>
           <div className="px-gutter pt-space-lg">
             <Notice icon="explore_off" title={isOrg ? 'Organisation not found' : 'Community not found'}>
               This {isOrg ? 'organisation' : 'community'} is not available. <Link to={back} className="text-primary underline">See all</Link>
@@ -56,7 +56,7 @@ export default function CommunityPage({ kind = 'community' }: { kind?: 'communit
   return (
     <>
       <DetailHeader title={c.name} />
-      <main className={`${COLUMN} min-h-screen pb-24 pt-header`}>
+      <main className={`${COLUMN} min-h-screen pb-nav pt-header`}>
         <section className="relative overflow-hidden bg-gradient-to-br from-[#1f3560] via-surface-container to-surface px-gutter pb-space-lg pt-space-lg">
           {c.cover ? <img src={c.cover} alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" /> : null}
           <div className="relative flex flex-col gap-space-sm">

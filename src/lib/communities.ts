@@ -4,13 +4,12 @@ import { configured } from './config'
 import { getVisitor } from './storage'
 import type { Community } from './types'
 
-/** The five communities every install starts with. The admin (Communities) adds songs, links and more to them. */
+/** The four communities every install starts with. The admin (Communities) adds songs, links and more to them. */
 const DEFAULTS: Community[] = [
   { slug: 'malayali', name: 'Malayali', script: 'മല', tagline: 'Connect', accent: 'gold', order: 1 },
   { slug: 'tamil', name: 'Tamil', script: 'தமி', tagline: 'Connect', accent: 'blue', order: 2 },
   { slug: 'telugu', name: 'Telugu', script: 'తె', tagline: 'Connect', accent: 'gold', order: 3 },
   { slug: 'kannada', name: 'Kannada', script: 'ಕನ್', tagline: 'Connect', accent: 'blue', order: 4 },
-  { slug: 'north-indian', name: 'North Indian', script: 'हिं', tagline: 'Connect', accent: 'gold', order: 5 },
 ].map((d) => ({
   kind: 'community' as const,
   description: '',

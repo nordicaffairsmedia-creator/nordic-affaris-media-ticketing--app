@@ -105,7 +105,7 @@ export function Page({ title, children }: { title?: string; children: ReactNode 
   return (
     <>
       <Header title={title} />
-      <main className={`${COLUMN} min-h-screen pb-24 pt-header`}>{children}</main>
+      <main className={`${COLUMN} min-h-screen pb-nav pt-header`}>{children}</main>
       <BottomNav />
     </>
   )

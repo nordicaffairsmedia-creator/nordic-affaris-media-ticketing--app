@@ -66,7 +66,7 @@ export default function OrganisationRegister() {
   return (
     <>
       <DetailHeader title="Register organisation" />
-      <main className={`${COLUMN} min-h-screen pb-24 pt-header`}>
+      <main className={`${COLUMN} min-h-screen pb-nav pt-header`}>
         {done ? (
           <div className="flex flex-col items-center gap-space-md px-gutter pt-space-xl text-center">
             <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-primary">Thank you</h1>
