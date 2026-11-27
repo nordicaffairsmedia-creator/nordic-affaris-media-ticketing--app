@@ -14,7 +14,7 @@ export default function Communities({ kind = 'community' }: { kind?: 'community'
   const list = isOrg ? orgs.list : communities
 
   return (
-    <Page title={isOrg ? 'Organisations' : 'Connect'}>
+    <Page title={isOrg ? 'Organisations' : undefined}>
       <div className="flex flex-col gap-space-xs px-gutter pt-space-md">
         <h1 className="font-headline-lg-mobile text-headline-lg-mobile leading-tight text-primary">{isOrg ? 'Organisations' : 'Connect'}</h1>
       </div>
