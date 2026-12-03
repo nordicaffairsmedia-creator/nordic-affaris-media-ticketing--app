@@ -49,7 +49,7 @@ export default function Confirmation() {
   return (
     <>
       <DetailHeader title="Booking" />
-      <main className={`${COLUMN} px-gutter pb-12 pt-20`}>
+      <main className={`${COLUMN} px-gutter pb-12 pt-header-lg`}>
         {!ref || !t ? (
           <Notice icon="link_off" title="This link is incomplete" action={<Link to="/tickets" className="mt-2 rounded-lg bg-primary px-4 py-2 font-label-md text-on-primary">My bookings</Link>} />
         ) : error ? (

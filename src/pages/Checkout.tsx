@@ -256,7 +256,7 @@ export default function Checkout() {
   return (
     <>
       <DetailHeader title="Checkout" />
-      <main className={`${COLUMN} px-gutter pb-40 pt-20`}>
+      <main className={`${COLUMN} px-gutter pb-40 pt-header-lg`}>
         {/* Stepper */}
         <ol className="mb-space-md flex items-start justify-between gap-1" aria-label="Checkout steps">
           {stepList.map((s, i) => (

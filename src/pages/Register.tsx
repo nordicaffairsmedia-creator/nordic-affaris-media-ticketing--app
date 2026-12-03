@@ -61,7 +61,7 @@ export default function Register({ onDone, intro = false }: { onDone: (v: Visito
   }
 
   return (
-    <main className="relative mx-auto flex min-h-[100dvh] w-full max-w-xl flex-col items-center overflow-hidden bg-background px-gutter pb-space-lg pt-14">
+    <main className="relative mx-auto flex min-h-[100dvh] w-full max-w-xl flex-col items-center overflow-hidden bg-background px-gutter pb-space-lg pt-top-safe">
       <div aria-hidden className="pointer-events-none absolute -top-32 left-1/2 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl" />
       <div aria-hidden className="pointer-events-none absolute -bottom-40 right-[-6rem] h-80 w-80 rounded-full bg-secondary/10 blur-3xl" />
 
