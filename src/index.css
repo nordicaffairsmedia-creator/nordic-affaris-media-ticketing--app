@@ -8,6 +8,8 @@
     margin: 0;
     padding: 0;
     background: #061426;
+    max-width: 100%;
+    overflow-x: hidden;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
   body {
@@ -106,3 +108,8 @@
   width: 0;
   animation: welcome-bar linear forwards;
 }
+
+/* iPhone: stop the page zooming and sliding sideways when a field is focused */
+html { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+body { position: relative; width: 100%; touch-action: pan-y; }
+input, textarea, select { font-size: 16px !important; }
